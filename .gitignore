@@ -1,0 +1,6 @@
+entorno/
+__pycache__/
+.pytest_cache/
+*.db
+*.log
+*.csv
